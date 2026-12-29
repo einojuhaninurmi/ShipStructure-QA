@@ -1,0 +1,19 @@
+# Local CAD sources, backups and SOLIDWORKS lock files
+*.zip
+*.[sS][lL][dD][pP][rR][tT]
+*.[sS][lL][dD][aA][sS][mM]
+~$*
+
+# Development environment
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+*.key
+*.pem
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
